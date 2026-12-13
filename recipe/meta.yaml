@@ -31,10 +31,10 @@ outputs:
         - pip
       run:
         - python >={{ python_min }}
-        - dask-core >=2021.8.1
+        - dask-core >=2024.12.0
         - diffpy.structure >=3
         - diffsims >=0.5.2
-        - hyperspy-base >=2.2
+        - hyperspy-base >=2.5
         - h5py >=2.10
         - imageio
         - lazy_loader
