@@ -1,5 +1,5 @@
 {% set name = "kikuchipy" %}
-{% set version = "0.14.2" %}
+{% set version = "0.15.0" %}
 {% set python_min = "3.10" %}
 
 package:
@@ -9,7 +9,7 @@ package:
 source:
   fn: {{ name }}-{{ version }}.tar.gz
   url: https://pypi.org/packages/source/{{ name[0] }}/{{ name }}/{{ name }}-{{ version }}.tar.gz
-  sha256: d597fa2a850e92c33b9270be417af1d09829b92b8960cb932978226028bd0c01
+  sha256: 7ce3410809e62eecceabad9b4c75aa85812e7fbbfc158807af614d9a3f101068
 
 build:
   number: 0
